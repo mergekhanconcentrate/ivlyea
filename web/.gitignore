@@ -1,0 +1,12 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+scripts/.bot-state-*.json
+scripts/.bot-*.log
+scripts/.anvil-*.log
+public/history-*.json
+scripts/.health.log*
+.last-good-deploy

@@ -1,0 +1,25 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Foundry
+out/
+cache/
+broadcast/*/31337/
+broadcast/**/dry-run/
+broadcast/**/*.lock
+.forge-snapshots/
+# Env
+.env
+.env.*
+!.env.example
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+# Python backtest
+__pycache__/
+*.pyc
+backtest/results/*.npz
+backtest/*.npz
+broadcast/**/run-[0-9]*.json
+backtest/results/unichain_edge_cache.json
+backtest/results/unichain_edge.log
+backtest/results/yardsticks.log
